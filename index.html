@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shaxsiy portfolio veb-sayt">
+  <title>Portfolio — Salom, Men</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ======= NAVBAR ======= -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand">Portfolio</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Bosh sahifa</a></li>
+        <li><a href="#about">Men haqimda</a></li>
+        <li><a href="#projects">Loyihalar</a></li>
+        <li><a href="#contact">Bog'lanish</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menyu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- ======= HERO ======= -->
+  <section class="hero" id="hero">
+    <div class="hero-wrap">
+      <div class="hero-image">
+        <!-- O'zingizning rasmingizni assets/avatar.jpg qilib saqlang -->
+        <img src="https://picsum.photos/400/500?random=1" alt="Fotografi">
+      </div>
+      <div class="hero-text">
+        <h1>Salom, men <span class="highlight">[ismingiz]</span></h1>
+        <p>[kasblingiz]</p>
+        <a href="#contact" class="btn">Bog'lanish</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= MEN HAQIMDA ======= -->
+  <section class="section" id="about">
+    <h2 class="section-title">Men haqimda</h2>
+    <div class="container">
+      <div class="about-cols">
+        <div class="about-text">
+                  <p>[qisqa bio]</p>
+                </div>
+        <div class="stats">
+          <div>
+            <div class="stat-num">2</div>
+            <div class="stat-label">Yil tajriba</div>
+          </div>
+          <div>
+            <div class="stat-num">5</div>
+            <div class="stat-label">Yuborilgan loyiha</div>
+          </div>
+          <div>
+            <div class="stat-num">10</div>
+            <div class="stat-label">Mukofotlangan ish</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= LOYIHALAR ======= -->
+  <section class="section" id="projects">
+    <h2 class="section-title">Loyihalar</h2>
+    <div class="container">
+      <div class="projects-grid">
+          <div class="project-card">
+            <img src="https://picsum.photos/600/400?random=2" alt="Proyekt 1">
+            <div class="card-body">
+              <h3>[loyiha nomlari]</h3>
+              <p>Oddiy, kutubxonasiz HTML/CSS/JS asosidagi shaxsiy portofoliya.</p>
+              <div class="card-footer">
+                <a href="#" class="btn">Ko'rish</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="https://picsum.photos/600/400?random=3" alt="Proyekt 2">
+            <div class="card-body">
+              <h3>[loyiha nomlari]</h3>
+              <p>Kitoblar ro'yxatini boshqarish uchun oddiy dastur.</p>
+              <div class="card-footer">
+                <a href="#" class="btn">Ko'rish</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="https://picsum.photos/600/400?random=4" alt="Proyekt 3">
+            <div class="card-body">
+              <h3>[loyiha nomlari]</h3>
+              <p>Vakillarni kunduz qo'llab-quvvatlash dasturi.</p>
+              <div class="card-footer">
+                <a href="#" class="btn">Ko'rish</a>
+              </div>
+            </div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= BOG'LANCHING ======= -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Bog'lanish</h2>
+      <form class="contact-form" id="contactForm">
+        <input type="text" placeholder="Ismingiz" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="5" placeholder="Xabaringiz..." required></textarea>
+        <button type="submit" class="btn">Yuborish</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Portfolio. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <!-- ======= MODAL ======= -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <a class="modal-link" id="modalLink" href="#" target="_blank">Kodni ko'rish</a>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
